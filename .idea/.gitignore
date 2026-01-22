@@ -1,0 +1,13 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+# 忽略依赖库（最重要，解决你那 1200 多个文件的问题）
+node_modules/
+
+# 忽略编译产物
+dist/
+build/
+
+.idea/
+.vscode/
+*.pth

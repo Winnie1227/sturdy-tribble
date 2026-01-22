@@ -38,11 +38,11 @@
           <h3>实时榜单</h3>
           <div class="realtime-ranking" :style="{ height: '200px' }">
             <ul ref="rankingList">
-              <li><span class="rank-item">图像001</span><span class="rank-time">用时2.1s</span></li>
-              <li><span class="rank-item">图像002</span><span class="rank-time">用时1.8s</span></li>
-              <li><span class="rank-item">图像003</span><span class="rank-time">用时2.4s</span></li>
-              <li><span class="rank-item">图像004</span><span class="rank-time">用时1.9s</span></li>
-              <li><span class="rank-item">图像005</span><span class="rank-time">用时2.2s</span></li>
+              <li><span class="rank-item">图像001</span><span class="rank-time">用时5.1s</span></li>
+              <li><span class="rank-item">图像002</span><span class="rank-time">用时6.8s</span></li>
+              <li><span class="rank-item">图像003</span><span class="rank-time">用时3.4s</span></li>
+              <li><span class="rank-item">图像004</span><span class="rank-time">用时8.9s</span></li>
+              <li><span class="rank-item">图像005</span><span class="rank-time">用时4.2s</span></li>
             </ul>
           </div>
         </div>
@@ -176,7 +176,8 @@ if (mapChart.value) {
     { name: '湖北', value: 110 },
     { name: '湖南', value: 100 },
     { name: '河南', value: 95 },
-    { name: '河北', value: 85 }
+    { name: '河北', value: 85 },
+    { name: '甘肃', value: 85 }
   ];
 
   console.log('地图数据准备:', mapData);
@@ -251,7 +252,8 @@ if (mapChart.value) {
         '湖北省': '湖北',
         '湖南省': '湖南',
         '河南省': '河南',
-        '河北省': '河北'
+        '河北省': '河北',
+        '甘肃省': '甘肃'
       }
     }]
   };
